@@ -3,5 +3,11 @@
   "owner": {
     "name": "higabi-code"
   },
-  "plugins": []
+  "plugins": [
+    {
+      "name": "hello-gabi",
+      "source": "./plugins/hello-gabi",
+      "description": "첫 번째 인사 및 할 일 정리 커스텀 스킬"
+    }
+  ]
 }
